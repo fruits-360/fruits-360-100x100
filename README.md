@@ -1,6 +1,6 @@
 # Fruits-360: A dataset of images containing fruits, vegetables, nuts, seeds and mushrooms #
 
-## Version: 2026.12.14.0 ##
+## Version: 2026.12.25.0 ##
 
 ## Branch: 100x100 ##
 
@@ -9,11 +9,11 @@ Almonds, Apples (different varieties: Crimson Snow, Golden, Golden-Red, Granny S
 
 ## Dataset properties ##
 
-Total number of images: 200201.
+Total number of images: 200516.
 
-Training set size: 150179 images.
+Training set size: 150416 images.
 
-Test set size: 50022 images.
+Test set size: 50100 images.
 
 Number of classes: 278 (fruits, vegetables, nuts, seeds and mushrooms).
 
